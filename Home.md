@@ -33,3 +33,7 @@ The features, data formats, commands and config are the same in every build. The
 - [Credits and license](Credits-and-License)
 
 Source code: [codex-skd/common-toolkit](https://github.com/codex-skd/common-toolkit) · Bugs and suggestions: [issue tracker](https://github.com/codex-skd/common-toolkit/issues)
+
+---
+
+Common Toolkit is a port of Placebo by Shadows_of_Fire (MIT) and includes code derived from Minecraft Forge (LGPL-2.1); it is distributed under the LGPL-2.1-or-later license.
