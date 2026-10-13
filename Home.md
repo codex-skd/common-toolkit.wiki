@@ -8,7 +8,7 @@
 
 | Minecraft | Loader | Common Toolkit | Java | Branch |
 |---|---|---|---|---|
-| 1.21.1 | NeoForge 21.1.249 | 0.0.0-beta.3 | 21 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 1.21.1 | NeoForge 21.1.259 | 0.0.0-beta.4 | 21 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 | 26.2 | NeoForge 26.2.0.57 | 1.1.0 | 25 | `minecraft/26.2/neoforge-26.2.0.57/main` |
 | 26.2 | NeoForge 26.2.0.45-beta *(legacy)* | 1.0.2 | 25 | `minecraft/26.2/neoforge-26.2.0.45-beta/main` |
 | 26.2 | NeoForge 26.2.0.37-beta *(legacy)* | 1.0.2 | 25 | `minecraft/26.2/neoforge-26.2.0.37-beta/main` |
