@@ -1,6 +1,6 @@
 # Gear sets and brewing mixes
 
-> Applies to all versions. On 1.21.1 item stacks use the `ItemStack` codec; on 26.2 the `ItemStackTemplate` codec. Both accept the usual `{"id": "...", "count": 1}` form.
+> Applies to all versions. On 1.21.1 item stacks use the `ItemStack` codec; on 26.x the `ItemStackTemplate` codec. Both accept the usual `{"id": "...", "count": 1}` form.
 
 Common Toolkit ships two [dynamic registries](Dynamic-Registries) that datapacks (and other mods) can fill.
 
@@ -53,4 +53,4 @@ Files: `data/<namespace>/common_toolkit/brewing_mixes/<name>.json`.
 |---|---|
 | `mix_type` | `potion` (turns one potion into another) or `container` (turns one potion container item into another, like water bottles into splash potions). |
 | `from`, `to` | Potion ids for `potion`, item ids for `container`. |
-| `ingredient` | The ingredient placed in the top slot, in the vanilla ingredient format of your Minecraft version: an item id or `#tag` on 26.2 (as in the example), `{"item": "..."}` or `{"tag": "..."}` on 1.21.1. |
+| `ingredient` | The ingredient placed in the top slot, in the vanilla ingredient format of your Minecraft version: an item id or `#tag` on 26.x (as in the example), `{"item": "..."}` or `{"tag": "..."}` on 1.21.1. |

@@ -15,4 +15,4 @@ Common Toolkit is distributed under the **GNU LGPL v2.1 or later** (because of t
 - LGPL text: [`COPYING.LESSER`](https://github.com/codex-skd/common-toolkit/blob/HEAD/COPYING.LESSER)
 - Placebo's MIT license and per-file attributions: [`NOTICE.md`](https://github.com/codex-skd/common-toolkit/blob/HEAD/NOTICE.md)
 
-Both files are included in every JAR, and a `-sources.jar` is published with every release. The source of every build is public at [codex-skd/common-toolkit](https://github.com/codex-skd/common-toolkit), one branch per Minecraft and NeoForge version (see [Home](Home#versions)).
+Both files are included in every JAR, and a `-sources.jar` is published with every release. The source of every build is public at [codex-skd/common-toolkit](https://github.com/codex-skd/common-toolkit), one branch per Minecraft and mod loader version (see [Home](Home#versions)).

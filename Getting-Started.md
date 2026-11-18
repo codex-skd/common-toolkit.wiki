@@ -1,10 +1,10 @@
 # Getting started
 
-> Applies to all versions. API names differ between 1.21.1 and 26.2 (see [Home](Home#what-changes-between-builds)).
+> Applies to all versions. API names differ between 1.21.1 and 26.x (see [Home](Home#what-changes-between-builds)).
 
 ## For players and modpacks
 
-1. Install NeoForge for your Minecraft version (at least the version in the [versions table](Home#versions)).
+1. Install Fabric (with Fabric API), Forge or NeoForge for your Minecraft version (at least the version in the [versions table](Home#versions)).
 2. Put the Common Toolkit JAR in the `mods` folder of the **server and every client** (it declares both sides and syncs registry data to clients).
 3. Install the mods that depend on it.
 
@@ -17,11 +17,11 @@ Common Toolkit adds no blocks, items or gameplay by itself. It does load datapac
 
 ```groovy
 dependencies {
-    implementation files("libs/common_toolkit-<minecraft>-neoforge-<neoforge>-<version>.jar")
+    implementation files("libs/common_toolkit-<minecraft>-<loader>-<loader version>-<version>.jar")
 }
 ```
 
-- Declare it as a required dependency in your `neoforge.mods.toml`:
+- Declare it as a required dependency: in `neoforge.mods.toml` (NeoForge), `mods.toml` (Forge) or `fabric.mod.json` (Fabric, under `depends`). NeoForge example:
 
 ```toml
 [[dependencies.yourmod]]
