@@ -8,18 +8,18 @@
 
 | Minecraft | Loader | Common Toolkit | Java | Branch |
 |---|---|---|---|---|
-| 1.21.1 | NeoForge 21.1.259 | 0.0.0-beta.7 | 21 | `minecraft/1.21.1/neoforge-21.1.259/main` |
-| 1.21.1 | Forge 52.1.21 | 0.0.0-beta.1 | 21 | `minecraft/1.21.1/forge-52.1.21/main` |
-| 1.21.1 | Fabric 0.19.5 (API 0.116.17) | 0.0.0-beta.1 | 21 | `minecraft/1.21.1/fabric-0.19.5/main` |
-| 26.1.2 | NeoForge 26.1.2.78 | 0.0.0-beta.1 | 25 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
-| 26.1.2 | Forge 64.1.4 | 0.0.0-beta.1 | 25 | `minecraft/26.1.2/forge-64.1.4/main` |
-| 26.1.2 | Fabric 0.19.5 (API 0.155.3) | 0.0.0-beta.1 | 25 | `minecraft/26.1.2/fabric-0.19.5/main` |
-| 26.2 | NeoForge 26.2.0.57 | 1.2.0 | 25 | `minecraft/26.2/neoforge-26.2.0.57/main` |
-| 26.2 | Forge 65.1.4 | 0.0.0-beta.1 | 25 | `minecraft/26.2/forge-65.1.4/main` |
-| 26.2 | Fabric 0.19.5 (API 0.161.0) | 0.0.0-beta.1 | 25 | `minecraft/26.2/fabric-0.19.5/main` |
-| 26.3 | NeoForge 26.3.0.26-beta | 0.0.0-beta.1 | 25 | `minecraft/26.3/neoforge-26.3.0.26-beta/main` |
-| 26.3 | Forge 66.0.11 | 0.0.0-beta.1 | 25 | `minecraft/26.3/forge-66.0.11/main` |
-| 26.3 | Fabric 0.19.5 (API 0.161.0) | 0.0.0-beta.1 | 25 | `minecraft/26.3/fabric-0.19.5/main` |
+| 1.21.1 | NeoForge 21.1.259 | 0.0.0-beta.9 | 21 | `minecraft/1.21.1/neoforge-21.1.259/main` |
+| 1.21.1 | Forge 52.1.21 | 0.0.0-beta.3 | 21 | `minecraft/1.21.1/forge-52.1.21/main` |
+| 1.21.1 | Fabric 0.19.5 (API 0.116.17) | 0.0.0-beta.3 | 21 | `minecraft/1.21.1/fabric-0.19.5/main` |
+| 26.1.2 | NeoForge 26.1.2.78 | 0.0.0-beta.3 | 25 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
+| 26.1.2 | Forge 64.1.4 | 0.0.0-beta.3 | 25 | `minecraft/26.1.2/forge-64.1.4/main` |
+| 26.1.2 | Fabric 0.19.5 (API 0.155.3) | 0.0.0-beta.3 | 25 | `minecraft/26.1.2/fabric-0.19.5/main` |
+| 26.2 | NeoForge 26.2.0.57 | 1.2.2 | 25 | `minecraft/26.2/neoforge-26.2.0.57/main` |
+| 26.2 | Forge 65.1.4 | 0.0.0-beta.3 | 25 | `minecraft/26.2/forge-65.1.4/main` |
+| 26.2 | Fabric 0.19.5 (API 0.161.0) | 0.0.0-beta.3 | 25 | `minecraft/26.2/fabric-0.19.5/main` |
+| 26.3 | NeoForge 26.3.0.26-beta | 0.0.0-beta.3 | 25 | `minecraft/26.3/neoforge-26.3.0.26-beta/main` |
+| 26.3 | Forge 66.0.11 | 0.0.0-beta.3 | 25 | `minecraft/26.3/forge-66.0.11/main` |
+| 26.3 | Fabric 0.19.5 (API 0.161.0) | 0.0.0-beta.3 | 25 | `minecraft/26.3/fabric-0.19.5/main` |
 | 26.2 | NeoForge 26.2.0.45-beta *(legacy)* | 1.0.2 | 25 | `minecraft/26.2/neoforge-26.2.0.45-beta/main` |
 | 26.2 | NeoForge 26.2.0.37-beta *(legacy)* | 1.0.2 | 25 | `minecraft/26.2/neoforge-26.2.0.37-beta/main` |
 | 26.2 | NeoForge 26.2.0.32-beta *(legacy)* | 0.0.0-beta.2 | 25 | `minecraft/26.2/neoforge-26.2.0.32-beta/main` |
